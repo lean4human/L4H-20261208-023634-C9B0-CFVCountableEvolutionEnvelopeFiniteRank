@@ -1,0 +1,101 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $K$ be a field and let $A$ be a $K$-vector space with a commutative bilinear product.",
+      "id": "algebra",
+      "lean_fragment": "(μ : A →ₗ[K] A →ₗ[K] A), (∀ x y, μ x y = μ y x) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "In arbitrary dimension, prove that if $A$ admits an injective multiplicative $K$-linear map into an evolution algebra with a Hamel natural basis, then $\\operatorname{im} L_x$ is finite-dimensional for every $x\\in A$.",
+      "id": "necessity",
+      "lean_fragment": "∀ x, FiniteDimensional K (μ x).range) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Suppose $A$ has an at most countable Hamel basis. Prove that these finite-rank conditions are sufficient: there exist an at most countable set $J$, an evolution algebra structure on $E=K^{(J)}$, and an injective multiplicative $K$-linear map $f\\colon A\\to E$",
+      "id": "countable-sufficiency",
+      "lean_fragment": "(∀ (I : Type w) [Countable I] (_ : Module.Basis I K A),",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Thus $f(A)$ is an ideal of $E$.",
+      "id": "envelope",
+      "lean_fragment": "cfvProductSpan ν = (cfvProductSpan μ).map f ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "If $A$ is infinite-dimensional, $E$ has a natural basis indexed by $\\mathbb N$.",
+      "id": "infinite-natural-basis",
+      "lean_fragment": "(¬FiniteDimensional K A → ∃ b : Module.Basis ℕ K (J →₀ K),",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-a937b27495362043ac064ea0fceef65f148746d4",
+  "reading": {
+    "en": {
+      "contribution": "For algebras with an at most countable Hamel basis, pointwise finite rank characterizes algebraic evolution embeddability and yields an ideal envelope with the same product span. The necessary condition holds in arbitrary dimensions.",
+      "credit": "Cristina Costoya, Amir Fernández Ouaridi and Antonio Viruel posed Question 2.3. Ivan Kaygorodov, Cándido Martín González and Antonio Viruel restated it in Question 42, third sentence. The pinned TrureTuring declarations supply the formal criterion and construction.",
+      "motivation": "Costoya, Fernández Ouaridi and Viruel give finite-dimensional ideal embeddings and use the polynomial algebra to ask how far the result extends to infinite dimension.",
+      "statement": "Let $K$ be a field and let $A$ be a $K$-vector space with a commutative bilinear product. Write $L_x(y)=xy$.\n\n1. In arbitrary dimension, prove that if $A$ admits an injective multiplicative $K$-linear map into an evolution algebra with a Hamel natural basis, then $\\operatorname{im} L_x$ is finite-dimensional for every $x\\in A$.\n2. Suppose $A$ has an at most countable Hamel basis. Prove that these finite-rank conditions are sufficient: there exist an at most countable set $J$, an evolution algebra structure on $E=K^{(J)}$, and an injective multiplicative $K$-linear map $f\\colon A\\to E$ such that\n   $$\n   E^2=f(A^2)\\subseteq f(A).\n   $$\n   Thus $f(A)$ is an ideal of $E$. If $A$ is infinite-dimensional, $E$ has a natural basis indexed by $\\mathbb N$.\n\nTogether these give an exact criterion for algebraic evolution embeddability for sources with at most countable Hamel dimension. This is the countable-basis case of Costoya, Fernández Ouaridi and Viruel's Question 2.3, which is restated in the third sentence of Kaygorodov, Martín González and Viruel's Question 42.",
+      "title": "Finite-rank criterion for countable evolution envelopes (Costoya–Fernández Ouaridi–Viruel Question 2.3)"
+    },
+    "zh": {
+      "contribution": "逐点有限秩在任意维数下都是必要条件。在至多可数 Hamel 维下，它也是充分条件，且可构造满足积张成空间等式的演化包络。",
+      "credit": "原问题见 Cristina Costoya、Amir Fernández Ouaridi 和 Antonio Viruel 的第 2.3 问。Ivan Kaygorodov、Cándido Martín González 和 Antonio Viruel 在第 42 问第三句重述。判据及构造的形式化证明来自固定版本的 TrureTuring。",
+      "motivation": "Costoya、Fernández Ouaridi 和 Viruel 证明了有限维理想嵌入，并据多项式代数的障碍询问嵌入定理如何推广到无限维。",
+      "statement": "设 $K$ 为任意域，$A$ 为带有交换双线性乘法的 $K$ 向量空间。记 $L_x(y)=xy$。\n\n1. 证明对任意维数的 $A$，如果存在从 $A$ 到一个具有 Hamel 自然基的演化代数的保乘法单射 $K$ 线性映射，那么对每个 $x\\in A$，$\\operatorname{im} L_x$ 都是有限维的。\n2. 假设 $A$ 具有至多可数的 Hamel 基。证明上述有限秩条件也是充分的，即存在至多可数的集合 $J$、$E=K^{(J)}$ 上的演化代数结构及保乘法单射 $K$ 线性映射 $f\\colon A\\to E$，满足\n   $$\n   E^2=f(A^2)\\subseteq f(A).\n   $$\n   因而 $f(A)$ 是 $E$ 的理想。若 $A$ 是无限维的，则 $E$ 具有以 $\\mathbb N$ 为指标集的自然基。\n\n这两点给出至多可数 Hamel 维数下代数嵌入演化代数的充要判据。其范围对应 Costoya、Fernández Ouaridi 和 Viruel 问题 2.3 的可数基情形，也是 Kaygorodov、Martín González 和 Viruel 问题 42 第三句所重述的同一提问。",
+      "title": "可数演化包络的有限秩判据（Costoya–Fernández Ouaridi–Viruel 问题 2.3）"
+    }
+  },
+  "repository": "lean4human/L4H-20261208-023634-C9B0-CFVCountableEvolutionEnvelopeFiniteRank",
+  "review_scope": {
+    "boundary_cases": "The countable hypothesis allows empty, finite and countably infinite bases. CFV's polynomial algebra exhibits the necessity obstruction. The pinned rank-one counterexample over F₂ shows that finite-rank sufficiency can fail for uncountable Hamel dimension.",
+    "correspondence": {
+      "conclusion": "The target proves arbitrary-dimensional necessity and a countable evolution envelope criterion with E² = f(A²) ⊆ f(A). For an infinite-dimensional source the envelope has a natural basis indexed by ℕ.",
+      "correspondence": "The finite-support obstruction of CFV Remark 2.2 gives the necessary condition. CFV Definition 3.1 supplies the envelope condition. The countable construction and both implications are the precise proposition in the frozen manuscript.",
+      "definitions": "Linear maps in both arguments encode bilinear multiplication. A Hamel natural basis has zero mixed products. cfvProductSpan spans all pair products.",
+      "hypotheses": "The field is arbitrary and the source product is commutative. Necessity assumes a multiplicative linear injection into a target with an arbitrary Hamel natural basis. The sufficient direction assumes an at most countable source Hamel basis and finite rank of every left multiplication.",
+      "reviewer": "site-review-8CmzFpwJtOV_zjU3d-toJa4UEZ5ZFDdrkBW2mywu230",
+      "scope": "The proposition answers Question 2.3 in the algebraic setting for at most countable source Hamel dimension, with arbitrary-dimensional necessity. The first two sentences of KMV Question 42 concern CFV Questions 3.7 and 5.8.",
+      "source_statement": "CFV arXiv:2609.32784v1, Question 2.3, p. 5 asks whether the embedding theorem extends to infinite-dimensional commutative algebras in any sense. KMV arXiv:2610.22248v1, §2.2.6, Question 42, third sentence, p. 26 repeats this question and attributes it to CFV Question 2.3."
+    },
+    "dependencies": "The frozen target imports only Mathlib basis and finite-dimensionality modules. Separate proof evidence comes from TrureTuring at ae730907a652f2aa2eabd563a82c9a38e038b9d3.",
+    "domains": "Arbitrary field and characteristic, commutative bilinear source algebra, Hamel basis and finite-support coordinates. Necessity allows independent dimensions for the source, target and target basis index.",
+    "nonvacuity": "The direct sum of countably many copies of K with coordinatewise multiplication is infinite-dimensional, has pointwise finite rank and embeds into itself with the required product span.",
+    "preparer": "site-publication-a937b27495362043ac064ea0fceef65f148746d4",
+    "reviewer": "site-review-8CmzFpwJtOV_zjU3d-toJa4UEZ5ZFDdrkBW2mywu230",
+    "source_sha256": "ff877fb409e22097d64f62e7d9447d1d1c22ac57dd405961ad0292c4bff2d252",
+    "target_digest": "527cb25bf7bb866e85320b5dba70658c10f35e8b86c5d57a86842e7ff2c24899"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Cristina Costoya",
+      "Amir Fernández Ouaridi",
+      "Antonio Viruel"
+    ],
+    "locator": "arXiv:2609.32784v1, §2, Question 2.3 (p. 5), algebraic natural-basis setting. arXiv:2610.22248v1, §2.2.6, Question 42 (p. 26), third sentence.",
+    "path": "README.md",
+    "prior_credit": "Costoya, Fernández Ouaridi and Viruel prove finite-dimensional ideal embeddability in Theorem 2.1 and give the polynomial obstruction in Remark 2.2. The TrureTuring formalization at ae730907a652f2aa2eabd563a82c9a38e038b9d3 proves arbitrary-dimensional necessity and countable-basis sufficiency with the product-span equality.",
+    "revision": "a937b27495362043ac064ea0fceef65f148746d4",
+    "sha256": "ff877fb409e22097d64f62e7d9447d1d1c22ac57dd405961ad0292c4bff2d252"
+  },
+  "source_digest": "ff877fb409e22097d64f62e7d9447d1d1c22ac57dd405961ad0292c4bff2d252",
+  "sources": {
+    "README.md": {
+      "sha256": "ff877fb409e22097d64f62e7d9447d1d1c22ac57dd405961ad0292c4bff2d252"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.LinearAlgebra.Basis.Basic\nimport Mathlib.LinearAlgebra.FiniteDimensional.Basic\n\nuniverse u v w z\n\n/-- The linear span of all products for a bilinear multiplication. -/\ndef cfvProductSpan {K : Type u} [Field K] {V : Type v}\n    [AddCommGroup V] [Module K V] (ν : V →ₗ[K] V →ₗ[K] V) : Submodule K V :=\n  Submodule.span K {p | ∃ x y, ν x y = p}\n\n/-- Finite-rank necessity in arbitrary dimensions and the full envelope criterion\nfor a commutative bilinear algebra with a countable Hamel basis. -/\ndef wishpool_target_prop : Prop :=\n  ∀ (K : Type u) [Field K] (A : Type v) [AddCommGroup A] [Module K A]\n    (μ : A →ₗ[K] A →ₗ[K] A), (∀ x y, μ x y = μ y x) →\n    (∀ (V : Type w) [AddCommGroup V] [Module K V] (B : Type z)\n      (b : Module.Basis B K V) (ν : V →ₗ[K] V →ₗ[K] V),\n      (∀ i j, i ≠ j → ν (b i) (b j) = 0) →\n      ∀ (f : A →ₗ[K] V), Function.Injective f →\n        (∀ x y, f (μ x y) = ν (f x) (f y)) →\n        ∀ x, FiniteDimensional K (μ x).range) ∧\n    (∀ (I : Type w) [Countable I] (_ : Module.Basis I K A),\n      (∀ x, FiniteDimensional K (μ x).range) ↔\n        ∃ (J : Type) (_ : Countable J)\n          (ν : (J →₀ K) →ₗ[K] (J →₀ K) →ₗ[K] (J →₀ K))\n          (f : A →ₗ[K] (J →₀ K)),\n          (∀ x y, ν x y = ν y x) ∧\n          (∃ (B : Type) (b : Module.Basis B K (J →₀ K)),\n            ∀ i j, i ≠ j → ν (b i) (b j) = 0) ∧\n          Function.Injective f ∧\n          (∀ x y, f (μ x y) = ν (f x) (f y)) ∧\n          cfvProductSpan ν = (cfvProductSpan μ).map f ∧\n          cfvProductSpan ν ≤ LinearMap.range f ∧\n          (¬FiniteDimensional K A → ∃ b : Module.Basis ℕ K (J →₀ K),\n            ∀ i j, i ≠ j → ν (b i) (b j) = 0))\n",
+    "state": "preparing",
+    "target_digest": "527cb25bf7bb866e85320b5dba70658c10f35e8b86c5d57a86842e7ff2c24899"
+  },
+  "target_id": "proposition"
+}

@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Every field characteristic and the zero vector space are allowed.",
+      "clause": "algebra",
+      "conclusion": "Both directions use the same source and product.",
+      "definitions": "The curried linear map expresses linearity in both arguments.",
+      "dependencies": "Mathlib fields, modules and linear maps.",
+      "hypotheses": "The outer hypothesis is commutativity. The definition permits associative or nonassociative algebras with or without a unit.",
+      "nonvacuity": "Zero multiplication works on every vector space. The countable construction also admits the algebraic direct sum of countably many copies of the field with coordinatewise multiplication.",
+      "quantifiers": "Every field and every source vector space with a bilinear product are quantified.",
+      "scope_and_credit": "CFV Theorem 2.1 and Question 2.3 use commutative algebras over a field.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The support argument holds for all Hamel basis cardinalities.",
+      "clause": "necessity",
+      "conclusion": "The range of each μ x is finite-dimensional. The target multiplication by f(x) has range in the span of the finitely many basis squares at the support of f(x).",
+      "definitions": "An algebraic Module.Basis has finitely supported coordinates. Bilinear expansion with vanishing mixed basis products gives target commutativity.",
+      "dependencies": "Module.Basis, LinearMap.range and FiniteDimensional.",
+      "hypotheses": "The target has an off-diagonal-zero Hamel basis, and the map is linear, injective and multiplicative.",
+      "nonvacuity": "For the polynomial algebra, multiplication by 1 has the entire infinite-dimensional space as its image, giving CFV's obstruction.",
+      "quantifiers": "Source and target dimensions and the target natural basis index are unrestricted. The conclusion is quantified over each x.",
+      "scope_and_credit": "CFV Remark 2.2 supplies the polynomial example. The pinned finiteRank_of_natural_basis_embedding proves the general necessary condition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The source basis may be finite or empty. The pinned rank-one example over F₂ shows why sufficiency has a dimension bound.",
+      "clause": "countable-sufficiency",
+      "conclusion": "The construction gives a single countably indexed coordinate algebra and one injection satisfying all of the envelope conditions. The reverse implication follows from finite-rank necessity.",
+      "definitions": "Countable means at most countable and Finsupp gives the algebraic direct sum. The subsequent conjuncts assert commutativity, a natural basis, injectivity and preservation of multiplication.",
+      "dependencies": "Countable, Module.Basis, Finsupp and LinearMap.",
+      "hypotheses": "The forward implication uses commutativity, the source basis and pointwise finite rank.",
+      "nonvacuity": "The infinite-dimensional coordinatewise algebra satisfies pointwise finite rank. The pinned proof constructs an envelope for every source satisfying the assumptions.",
+      "quantifiers": "The countability hypothesis binds the source basis index of the criterion. The constructed target has a countable coordinate index.",
+      "scope_and_credit": "The restricted positive answer to CFV Question 2.3 and KMV Question 42 sentence three is formalized by exists_countable_full_envelope and evolution_embedding_iff_finiteRank.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The definition by pair products is valid in characteristic two and for zero products.",
+      "clause": "envelope",
+      "conclusion": "E² equals f(A²) and lies in f(A). For any e in E and a in f(A), ea lies in E², so f(A) is an ideal. The quotient product is zero.",
+      "definitions": "cfvProductSpan is the span of all pair products, and Submodule.map is linear image.",
+      "dependencies": "Submodule.span, Submodule.map and LinearMap.range.",
+      "hypotheses": "The construction is bilinear and f preserves multiplication.",
+      "nonvacuity": "In the infinite coordinatewise example, the identity map realizes equality of the full product spans.",
+      "quantifiers": "Both relations apply to the same witnesses ν and f as in the countable construction.",
+      "scope_and_credit": "The inclusion is CFV Definition 3.1. The equality and countable construction are supplied by the pinned exists_countable_full_envelope.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For finite and zero dimensions this additional requirement is conditional.",
+      "clause": "infinite-natural-basis",
+      "conclusion": "Reindex the coordinate basis by an equivalence with ℕ. The mixed products remain zero.",
+      "definitions": "A basis indexed by ℕ whose distinct vectors multiply to zero is a countably infinite natural basis.",
+      "dependencies": "FiniteDimensional, Module.Basis and the countably infinite index equivalence.",
+      "hypotheses": "The injective linear map from an infinite-dimensional source forces the countable coordinate index to be infinite.",
+      "nonvacuity": "An algebraic direct sum over ℕ with coordinatewise multiplication realizes the infinite-dimensional case.",
+      "quantifiers": "The conditional conclusion is for the same constructed target and product.",
+      "scope_and_credit": "This conclusion is in the pinned exists_countable_full_envelope theorem and is part of the stated countable extension of CFV Question 2.3.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6c595cbaa3c11a759203765ea71ad64b243b4e4a38c88177f32c5bc7aeaa7a03",
+  "repository": "lean4human/L4H-20261208-023634-C9B0-CFVCountableEvolutionEnvelopeFiniteRank",
+  "reviewer_operation": "site-review-8CmzFpwJtOV_zjU3d-toJa4UEZ5ZFDdrkBW2mywu230",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The actual frozen README and Target.lean agree on the source algebra, dimension-free necessary condition and exact countable criterion. The latter includes the countable finitely supported target, natural basis, multiplicative linear injection, product-span equality and inclusion, and a basis indexed by ℕ when the source is infinite-dimensional. The two source papers ask the broader extension question. The frozen manuscript explicitly identifies this positive answer in the countable Hamel setting. CFV's finite-dimensional theorem and polynomial obstruction are credited separately from the pinned proof of the countable criterion. The second and first sentences of KMV Question 42 address separate CFV Questions 5.8 and 3.7.",
+  "source_digest": "ff877fb409e22097d64f62e7d9447d1d1c22ac57dd405961ad0292c4bff2d252",
+  "target_id": "proposition"
+}

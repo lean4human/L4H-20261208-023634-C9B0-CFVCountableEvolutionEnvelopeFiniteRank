@@ -24,6 +24,30 @@
           "value": "该判据把可数 Hamel 维数下的演化代数嵌入问题归结为逐个检验左乘像是否有限维。构造出的理想嵌入还确定了环境代数的积张成空间。"
         }
       },
+      "review": {
+        "boundary_cases": "The countable hypothesis allows empty, finite and countably infinite bases. CFV's polynomial algebra exhibits the necessity obstruction. The pinned rank-one counterexample over F₂ shows that finite-rank sufficiency can fail for uncountable Hamel dimension.",
+        "correspondence": {
+          "conclusion": "The target proves arbitrary-dimensional necessity and a countable evolution envelope criterion with E² = f(A²) ⊆ f(A). For an infinite-dimensional source the envelope has a natural basis indexed by ℕ.",
+          "correspondence": "The finite-support obstruction of CFV Remark 2.2 gives the necessary condition. CFV Definition 3.1 supplies the envelope condition. The countable construction and both implications are the precise proposition in the frozen manuscript.",
+          "definitions": "Linear maps in both arguments encode bilinear multiplication. A Hamel natural basis has zero mixed products. cfvProductSpan spans all pair products.",
+          "hypotheses": "The field is arbitrary and the source product is commutative. Necessity assumes a multiplicative linear injection into a target with an arbitrary Hamel natural basis. The sufficient direction assumes an at most countable source Hamel basis and finite rank of every left multiplication.",
+          "reviewer": "site-review-8CmzFpwJtOV_zjU3d-toJa4UEZ5ZFDdrkBW2mywu230",
+          "scope": "The proposition answers Question 2.3 in the algebraic setting for at most countable source Hamel dimension, with arbitrary-dimensional necessity. The first two sentences of KMV Question 42 concern CFV Questions 3.7 and 5.8.",
+          "source_statement": "CFV arXiv:2609.32784v1, Question 2.3, p. 5 asks whether the embedding theorem extends to infinite-dimensional commutative algebras in any sense. KMV arXiv:2610.22248v1, §2.2.6, Question 42, third sentence, p. 26 repeats this question and attributes it to CFV Question 2.3."
+        },
+        "dependencies": "The frozen target imports only Mathlib basis and finite-dimensionality modules. Separate proof evidence comes from TrureTuring at ae730907a652f2aa2eabd563a82c9a38e038b9d3.",
+        "domains": "Arbitrary field and characteristic, commutative bilinear source algebra, Hamel basis and finite-support coordinates. Necessity allows independent dimensions for the source, target and target basis index.",
+        "evidence": {
+          "audit_sha256": "8354cb7bffb5d9cd40070db7ca6927d2715f10b2056cb9c74ac03b0fa372b1ae",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6c595cbaa3c11a759203765ea71ad64b243b4e4a38c88177f32c5bc7aeaa7a03"
+        },
+        "nonvacuity": "The direct sum of countably many copies of K with coordinatewise multiplication is infinite-dimensional, has pointwise finite rank and embeds into itself with the required product span.",
+        "preparer": "site-publication-a937b27495362043ac064ea0fceef65f148746d4",
+        "reviewer": "site-review-8CmzFpwJtOV_zjU3d-toJa4UEZ5ZFDdrkBW2mywu230",
+        "source_sha256": "ff877fb409e22097d64f62e7d9447d1d1c22ac57dd405961ad0292c4bff2d252",
+        "target_digest": "527cb25bf7bb866e85320b5dba70658c10f35e8b86c5d57a86842e7ff2c24899"
+      },
       "source": {
         "authors": [
           "Cristina Costoya",
@@ -36,7 +60,7 @@
         "revision": "a937b27495362043ac064ea0fceef65f148746d4",
         "sha256": "ff877fb409e22097d64f62e7d9447d1d1c22ac57dd405961ad0292c4bff2d252"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "527cb25bf7bb866e85320b5dba70658c10f35e8b86c5d57a86842e7ff2c24899"
     }
   }
