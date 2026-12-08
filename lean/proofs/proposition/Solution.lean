@@ -6,7 +6,7 @@ universe u v w z
 
 open D5.S3.QuadraticForms.EvolutionAlgebras.CountableEvolutionEnvelope
 
-theorem wishpool_solution : wishpool_target_prop.{u, v, w, z} := by
+theorem wishpool_solution : wishpool_target_prop := by
   intro K _ A _ _ μ comm
   constructor
   · intro V _ _ B b ν hoff f hf hmul
